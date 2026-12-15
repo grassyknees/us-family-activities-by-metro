@@ -1,31 +1,31 @@
 {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-09",
   "findings": [
     {
       "id": "free-share",
       "title": "Where kids' events are most often free",
-      "text": "Across all 42 metros, 24% of the 6,382 dated events in the next 30 days are free. The highest free shares are in [Denver](https://grassyknees.com/denver) (49% of 246), [Orlando](https://grassyknees.com/orlando) (48% of 157) and [Las Vegas](https://grassyknees.com/las-vegas) (45% of 110); the lowest are in [Baltimore](https://grassyknees.com/baltimore) (10% of 194), [Pittsburgh](https://grassyknees.com/pittsburgh) (12% of 142) and [Jacksonville](https://grassyknees.com/jacksonville) (13% of 120). (Metros with at least 50 upcoming events.)"
+      "text": "Across all 42 metros, 20.8% of the 4,706 dated events in the next 30 days are free. The highest free shares are in [Orlando](https://grassyknees.com/orlando) (48% of 107), [Denver](https://grassyknees.com/denver) (41% of 155) and [Las Vegas](https://grassyknees.com/las-vegas) (40% of 86); the lowest are in [Boston](https://grassyknees.com/boston) (9% of 198), [Baltimore](https://grassyknees.com/baltimore) (9% of 164) and [Nashville](https://grassyknees.com/nashville) (10% of 60). (Metros with at least 50 upcoming events.)"
     },
     {
       "id": "ticket-price",
       "title": "What a paid kids' event costs",
-      "text": "The typical metro's median paid ticket is $20 (median of 42 metro medians; usually one child's ticket as the organizer lists it). The most expensive are [San Diego](https://grassyknees.com/san-diego) ($36.50), [Phoenix](https://grassyknees.com/phoenix) ($29.99) and [Orlando](https://grassyknees.com/orlando) ($29.23); the cheapest are [Cincinnati](https://grassyknees.com/cincinnati) ($12), [Baltimore](https://grassyknees.com/baltimore) ($12.50) and [Kansas City](https://grassyknees.com/kansas-city) ($13)."
+      "text": "The typical metro's median paid ticket is $21 (median of 42 metro medians; usually one child's ticket as the organizer lists it). The most expensive are [San Antonio](https://grassyknees.com/san-antonio) ($32.98), [Phoenix](https://grassyknees.com/phoenix) ($32.95) and [Denver](https://grassyknees.com/denver) ($30); the cheapest are [Cincinnati](https://grassyknees.com/cincinnati) ($12), [Baltimore](https://grassyknees.com/baltimore) ($12) and [Columbus](https://grassyknees.com/columbus) ($13)."
     },
     {
       "id": "category-mix",
       "title": "What kind of activities there are",
-      "text": "Community is the largest category: 28.2% of 10,858 current listings, ahead of Arts & crafts (23.3%) and Outdoors (18.4%). It leads (or ties) in 29 of 42 metros; the exceptions are [New York](https://grassyknees.com/new-york) (Arts & crafts), [Dallas](https://grassyknees.com/dallas-fort-worth) (Arts & crafts), [Washington](https://grassyknees.com/washington-dc) (Arts & crafts), [Miami](https://grassyknees.com/miami) (Arts & crafts), [Phoenix](https://grassyknees.com/phoenix) (Arts & crafts), [Boston](https://grassyknees.com/boston) (Arts & crafts), [San Francisco](https://grassyknees.com/san-francisco) (Arts & crafts), [Seattle](https://grassyknees.com/seattle) (Arts & crafts), [Minneapolis](https://grassyknees.com/minneapolis) (Arts & crafts), [Tampa](https://grassyknees.com/tampa) (Arts & crafts), [Austin](https://grassyknees.com/austin) (Arts & crafts), [Pittsburgh](https://grassyknees.com/pittsburgh) (Arts & crafts) and [Milwaukee](https://grassyknees.com/milwaukee) (Outdoors)."
+      "text": "Community is the largest category: 25.6% of 9,003 current listings, ahead of Outdoors (21.1%) and Arts & crafts (20.7%). It leads (or ties) in 20 of 42 metros; the exceptions are [New York](https://grassyknees.com/new-york) (Arts & crafts), [Los Angeles](https://grassyknees.com/los-angeles) (Outdoors), [Dallas](https://grassyknees.com/dallas-fort-worth) (Arts & crafts), [Houston](https://grassyknees.com/houston) (Arts & crafts), [Atlanta](https://grassyknees.com/atlanta) (Arts & crafts), [Washington](https://grassyknees.com/washington-dc) (Arts & crafts), [Miami](https://grassyknees.com/miami) (Arts & crafts), [Phoenix](https://grassyknees.com/phoenix) (Arts & crafts), [Boston](https://grassyknees.com/boston) (Arts & crafts), [Riverside](https://grassyknees.com/riverside) (Outdoors), [San Francisco](https://grassyknees.com/san-francisco) (Outdoors), [Detroit](https://grassyknees.com/detroit) (Outdoors), [Minneapolis](https://grassyknees.com/minneapolis) (Arts & crafts), [Tampa](https://grassyknees.com/tampa) (Outdoors), [San Antonio](https://grassyknees.com/san-antonio) (Outdoors), [Austin](https://grassyknees.com/austin) (Arts & crafts), [Sacramento](https://grassyknees.com/sacramento) (Outdoors), [Cincinnati](https://grassyknees.com/cincinnati) (Arts & crafts), [Kansas City](https://grassyknees.com/kansas-city) (Outdoors), [Virginia Beach](https://grassyknees.com/virginia-beach) (Outdoors), [Raleigh](https://grassyknees.com/raleigh) (Outdoors) and [Milwaukee](https://grassyknees.com/milwaukee) (Outdoors)."
     },
     {
       "id": "free-vs-price",
       "title": "Free-heavy metros are not necessarily cheaper",
-      "text": "Across the 42 metros with at least 50 upcoming events, there is only a weak rank correlation between a metro's free-event share and its median paid ticket (Spearman's rho = 0.14). A metro with many free events does not reliably have cheaper paid ones.",
-      "rho": 0.138
+      "text": "Across the 42 metros with at least 50 upcoming events, there is no rank correlation between a metro's free-event share and its median paid ticket (Spearman's rho = 0.04). A metro with many free events does not reliably have cheaper paid ones.",
+      "rho": 0.041
     },
     {
       "id": "coverage-depth",
       "title": "Read the counts as catalog coverage, not per-capita supply",
-      "text": "Current listings per 100,000 residents range from [Denver](https://grassyknees.com/denver) (16.7) down to [New York](https://grassyknees.com/new-york) (1.6), with a median of 8.4. Large metros are not proportionally larger in the catalog, so compare shares and medians across metros, not raw counts."
+      "text": "Current listings per 100,000 residents range from [Denver](https://grassyknees.com/denver) (13.1) down to [New York](https://grassyknees.com/new-york) (1.4), with a median of 7.3. Large metros are not proportionally larger in the catalog, so compare shares and medians across metros, not raw counts."
     }
   ]
 }
