@@ -1,43 +1,43 @@
 metro_id,metro,states,metro_population,listings_current,events_next_30_days,free_events_next_30_days,free_share_pct,programs,places,outdoors,arts_and_crafts,stem_and_discovery,sports_and_play,community,cooking,other,median_paid_event_price_usd,towns_with_listings,last_checked
-new-york,New York–Newark–Jersey City,NY / NJ,20112448,221,124,16,13,41,51,33,63,30,36,57,2,0,22,74,2026-12-09
-los-angeles,Los Angeles–Long Beach–Anaheim,CA,12844441,174,91,14,15,45,29,42,31,19,40,39,3,0,22.5,50,2026-12-19
-chicago,Chicago–Naperville–Elgin,IL / IN,9434123,188,111,28,25,40,32,40,27,29,51,36,5,0,18,54,2026-12-08
-dallas-fort-worth,Dallas–Fort Worth–Arlington,TX,8477157,198,96,17,18,61,34,30,41,42,42,39,4,0,20.98,35,2026-12-19
-houston,Houston–Pasadena–The Woodlands,TX,7904627,173,93,8,9,52,27,27,40,28,42,33,3,0,20,24,2026-12-09
-atlanta,Atlanta–Sandy Springs–Roswell,GA,6482182,192,117,17,15,40,33,53,45,22,23,46,3,0,25,42,2026-12-09
-washington-dc,Washington–Arlington–Alexandria,DC / VA / MD / WV,6465724,152,75,21,28,47,28,34,38,20,31,27,2,0,14.5,38,2026-12-08
-miami,Miami–Fort Lauderdale–West Palm Beach,FL,6391072,228,103,16,16,72,47,49,52,52,36,38,1,0,24.5,43,2026-12-09
-philadelphia,Philadelphia–Camden–Wilmington,PA / NJ / DE / MD,6329118,208,102,18,18,55,49,51,42,22,50,36,7,0,18,49,2026-12-08
-phoenix,Phoenix–Mesa–Chandler,AZ,5228938,216,110,22,20,49,49,51,51,31,38,41,4,0,30,27,2026-12-09
-boston,Boston–Cambridge–Newton,MA / NH,5034221,209,125,11,9,21,60,50,55,16,42,42,4,0,18,62,2026-12-08
-riverside,Riverside–San Bernardino–Ontario,CA,4769007,169,46,10,22,39,83,60,17,23,31,38,0,0,20,39,2026-12-09
-san-francisco,San Francisco–Oakland–Fremont,CA,4630041,161,70,16,23,29,58,47,24,29,35,24,2,0,24.31,41,2026-12-08
-detroit,Detroit–Warren–Dearborn,MI,4390913,165,62,11,18,45,53,46,22,26,34,35,2,0,13,49,2026-12-19
-seattle,Seattle–Tacoma–Bellevue,WA,4161883,212,118,30,25,27,64,48,40,27,49,45,3,0,18,41,2026-12-09
-minneapolis,Minneapolis–St. Paul–Bloomington,MN / WI,3790295,173,89,23,26,25,48,48,40,20,36,28,1,0,24.5,38,2026-12-08
-tampa,Tampa–St. Petersburg–Clearwater,FL,3418895,169,71,22,31,30,68,47,30,28,31,32,1,0,25,29,2026-12-09
-san-diego,San Diego–Chula Vista–Carlsbad,CA,3282248,189,79,10,13,57,48,43,34,31,32,46,3,0,33.5,27,2026-12-08
-denver,Denver–Aurora–Centennial,CO,3092037,240,90,15,17,74,66,47,32,48,45,68,0,0,28.98,39,2026-12-19
-orlando,Orlando–Kissimmee–Sanford,FL,2957672,174,70,36,51,28,69,47,30,19,40,34,4,0,35,31,2026-12-09
-charlotte,Charlotte–Concord–Gastonia,NC / SC,2938830,184,86,11,13,33,60,41,23,25,40,52,3,0,20,31,2026-12-09
-baltimore,Baltimore–Columbia–Towson,MD,2857781,183,96,8,8,28,56,39,30,33,28,52,1,0,16,40,2026-12-09
-st-louis,St. Louis,MO / IL,2814421,155,84,13,15,27,42,31,20,21,29,44,10,0,20,38,2026-12-09
-san-antonio,San Antonio–New Braunfels,TX,2813140,157,62,7,11,39,54,47,24,25,29,31,1,0,32.98,12,2026-12-08
-austin,Austin–Round Rock–San Marcos,TX,2620945,181,76,12,16,46,58,41,45,26,28,41,0,0,28,26,2026-12-09
-portland,Portland–Vancouver–Hillsboro,OR / WA,2542282,170,72,13,18,35,58,35,33,24,39,39,0,0,19.75,30,2026-12-09
-sacramento,Sacramento–Roseville–Folsom,CA,2477274,195,67,24,36,41,78,54,15,35,46,45,0,0,26.9,33,2026-12-19
-pittsburgh,Pittsburgh,PA,2421992,145,61,12,20,10,73,39,22,21,33,29,1,0,18.99,40,2026-12-08
-las-vegas,Las Vegas–Henderson–North Las Vegas,NV,2407226,190,61,28,46,62,61,32,37,29,36,56,0,0,27,11,2026-12-19
-cincinnati,Cincinnati,OH / KY / IN,2312858,182,93,19,20,35,49,41,48,23,32,36,2,0,11,32,2026-12-09
-kansas-city,Kansas City,MO / KS,2270682,162,64,16,25,33,64,42,31,28,29,30,2,0,13.5,24,2026-12-09
-columbus,Columbus,OH,2242028,193,80,20,25,54,57,45,39,21,44,43,1,0,16,30,2026-12-19
-indianapolis,Indianapolis–Carmel–Greenwood,IN,2205695,142,64,15,23,16,61,39,20,21,29,32,1,0,18,17,2026-12-03
-nashville,Nashville–Davidson–Murfreesboro–Franklin,TN,2197416,138,50,5,10,25,61,32,18,16,22,48,2,0,28,15,2026-12-03
-cleveland,Cleveland,OH,2165775,137,41,13,32,28,67,43,12,18,23,37,4,0,20,40,2026-12-08
-san-jose,San Jose–Sunnyvale–Santa Clara,CA,1984473,172,37,8,22,48,79,45,17,27,36,46,1,0,28,20,2026-12-19
-virginia-beach,Virginia Beach–Chesapeake–Norfolk,VA / NC,1797213,134,37,6,16,34,63,43,12,21,28,30,0,0,16,15,2026-12-03
-jacksonville,Jacksonville,FL,1785500,133,49,4,8,29,54,31,25,13,26,30,8,0,30,15,2026-12-08
-providence,Providence–Warwick,RI / MA,1708161,133,40,6,15,45,48,33,22,20,16,37,5,0,27.5,28,2026-12-09
-raleigh,Raleigh–Cary,NC,1595720,119,32,5,16,28,59,41,17,10,27,24,0,0,14,18,2026-12-08
-milwaukee,Milwaukee–Waukesha,WI,1575010,146,65,8,12,27,50,52,19,22,20,31,2,0,15,23,2026-12-09
-oklahoma-city,Oklahoma City,OK,1512813,132,49,16,33,21,57,27,24,22,28,31,0,0,16,17,2026-12-08
+new-york,New York–Newark–Jersey City,NY / NJ,20112448,197,105,23,22,40,48,34,53,27,34,47,2,0,23.49,66,2026-12-28
+los-angeles,Los Angeles–Long Beach–Anaheim,CA,12844441,151,74,12,16,45,29,35,24,19,40,31,2,0,22.5,44,2026-12-19
+chicago,Chicago–Naperville–Elgin,IL / IN,9434123,172,99,34,34,37,32,37,22,28,49,31,5,0,18,48,2026-12-28
+dallas-fort-worth,Dallas–Fort Worth–Arlington,TX,8477157,182,84,26,31,60,34,30,36,41,37,36,2,0,20,35,2026-12-28
+houston,Houston–Pasadena–The Woodlands,TX,7904627,158,77,12,16,50,27,28,30,28,39,31,2,0,20,24,2026-12-28
+atlanta,Atlanta–Sandy Springs–Roswell,GA,6482182,166,95,19,20,38,33,53,31,22,22,36,2,0,25,39,2026-12-28
+washington-dc,Washington–Arlington–Alexandria,DC / VA / MD / WV,6465724,147,68,25,37,47,28,33,38,20,29,25,2,0,13.99,37,2026-12-28
+miami,Miami–Fort Lauderdale–West Palm Beach,FL,6391072,208,92,27,29,64,46,46,45,49,32,35,1,0,24,40,2026-12-28
+philadelphia,Philadelphia–Camden–Wilmington,PA / NJ / DE / MD,6329118,181,82,13,16,50,49,48,36,18,45,29,5,0,15.99,46,2026-12-08
+phoenix,Phoenix–Mesa–Chandler,AZ,5228938,189,84,22,26,49,49,42,39,31,38,36,3,0,32.95,28,2026-12-28
+boston,Boston–Cambridge–Newton,MA / NH,5034221,182,96,16,17,21,60,47,40,18,40,34,3,0,15,59,2026-12-28
+riverside,Riverside–San Bernardino–Ontario,CA,4769007,153,36,17,47,32,83,58,14,21,31,29,0,0,20,38,2026-12-28
+san-francisco,San Francisco–Oakland–Fremont,CA,4630041,148,63,21,33,27,57,42,23,27,32,23,1,0,25,40,2026-12-28
+detroit,Detroit–Warren–Dearborn,MI,4390913,152,48,17,35,45,53,41,18,27,33,33,0,0,15,43,2026-12-28
+seattle,Seattle–Tacoma–Bellevue,WA,4161883,178,87,26,30,27,64,44,28,25,48,31,2,0,16,36,2026-11-26
+minneapolis,Minneapolis–St. Paul–Bloomington,MN / WI,3790295,168,89,32,36,24,48,47,36,21,36,27,1,0,23,36,2026-12-28
+tampa,Tampa–St. Petersburg–Clearwater,FL,3418895,160,62,20,32,30,67,49,23,28,31,28,1,0,27,28,2026-12-28
+san-diego,San Diego–Chula Vista–Carlsbad,CA,3282248,171,66,12,18,53,48,42,22,28,31,46,2,0,39,27,2026-12-28
+denver,Denver–Aurora–Centennial,CO,3092037,204,83,12,14,46,66,49,29,45,40,41,0,0,23.98,37,2026-12-28
+orlando,Orlando–Kissimmee–Sanford,FL,2957672,165,62,30,48,26,69,47,28,19,37,31,3,0,32,30,2026-12-28
+charlotte,Charlotte–Concord–Gastonia,NC / SC,2938830,159,62,10,16,32,60,38,20,23,39,37,2,0,18,31,2026-12-28
+baltimore,Baltimore–Columbia–Towson,MD,2857781,176,89,19,21,28,56,41,29,32,28,45,1,0,17.5,39,2026-12-28
+st-louis,St. Louis,MO / IL,2814421,142,72,17,24,27,42,34,14,25,26,34,9,0,25,38,2026-12-28
+san-antonio,San Antonio–New Braunfels,TX,2813140,153,61,13,21,38,54,43,21,25,28,34,2,0,38.5,11,2026-12-28
+austin,Austin–Round Rock–San Marcos,TX,2620945,169,64,12,19,46,57,40,31,28,30,40,0,0,31.5,25,2026-12-28
+portland,Portland–Vancouver–Hillsboro,OR / WA,2542282,162,64,17,27,35,58,35,27,24,37,39,0,0,19.5,30,2026-12-28
+sacramento,Sacramento–Roseville–Folsom,CA,2477274,167,45,21,47,41,78,49,8,29,45,36,0,0,21,32,2026-12-19
+pittsburgh,Pittsburgh,PA,2421992,148,64,16,25,9,73,39,22,23,32,31,1,0,18,40,2026-12-28
+las-vegas,Las Vegas–Henderson–North Las Vegas,NV,2407226,180,50,30,60,60,61,28,31,32,35,54,0,0,22.95,12,2026-12-28
+cincinnati,Cincinnati,OH / KY / IN,2312858,158,73,21,29,34,49,39,36,22,31,28,2,0,10,29,2026-12-08
+kansas-city,Kansas City,MO / KS,2270682,158,58,16,28,33,64,42,26,33,29,26,2,0,12,22,2026-12-28
+columbus,Columbus,OH,2242028,178,64,16,25,53,57,47,31,20,39,40,1,0,20,29,2026-12-28
+indianapolis,Indianapolis–Carmel–Greenwood,IN,2205695,133,53,14,26,16,61,35,17,23,29,29,0,0,18.5,17,2026-12-28
+nashville,Nashville–Davidson–Murfreesboro–Franklin,TN,2197416,130,45,6,13,22,61,36,20,15,23,34,2,0,28,15,2026-12-28
+cleveland,Cleveland,OH,2165775,132,36,11,31,26,67,39,11,21,22,36,3,0,19,39,2026-12-28
+san-jose,San Jose–Sunnyvale–Santa Clara,CA,1984473,168,38,13,34,42,79,49,12,28,32,46,1,0,30,20,2026-12-28
+virginia-beach,Virginia Beach–Chesapeake–Norfolk,VA / NC,1797213,146,47,11,23,34,63,47,13,23,30,33,0,0,16,15,2026-12-28
+jacksonville,Jacksonville,FL,1785500,129,44,12,27,29,54,33,23,15,27,27,4,0,25,15,2026-12-28
+providence,Providence–Warwick,RI / MA,1708161,122,36,11,31,36,48,34,19,20,16,29,4,0,15,27,2026-12-28
+raleigh,Raleigh–Cary,NC,1595720,121,33,12,36,28,59,40,18,12,26,25,0,0,13.5,18,2026-12-28
+milwaukee,Milwaukee–Waukesha,WI,1575010,144,63,13,21,26,50,55,21,22,20,24,2,0,15,23,2026-12-28
+oklahoma-city,Oklahoma City,OK,1512813,122,44,17,39,16,57,27,15,24,27,29,0,0,14,15,2026-12-28
